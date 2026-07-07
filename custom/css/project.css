@@ -1,0 +1,45 @@
+.kv-swiper-first .image-container {
+    background-size: 100%;
+}
+.kv-swiper-first .swiper-slide.swiper-slide-active .image-container {
+    background-position: center
+}
+
+@media (min-width: 992px) {
+    .image-container {
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+    .kv-swiper-first .image-container {
+        background-size: 100%;
+    }
+    .kv-swiper-first .swiper-slide.swiper-slide-active .image-container {
+        background-size: 100%;
+    }
+}
+
+/* Image */
+.glightbox:hover .gallery-caption {
+    opacity: 1;
+}
+.image-gallery {
+    transition: 0.3s
+}
+.image-gallery:hover {
+    background-size: 105%;
+}
+.gallery-thumb {
+    position: relative;
+}
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 25px 15px 15px;
+    width: 100%;
+    color: white;
+    opacity: 0;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(255, 255, 255, 0) 100%);
+    transition: 0.3s;
+}

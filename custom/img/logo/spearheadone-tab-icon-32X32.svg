@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 26.78 30.11">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        stroke: url(#linear-gradient-8);
+      }
+
+      .cls-3, .cls-4, .cls-2, .cls-5, .cls-6 {
+        stroke-linejoin: round;
+        stroke-width: .25px;
+      }
+
+      .cls-3, .cls-7 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-4 {
+        stroke: url(#linear-gradient-6);
+      }
+
+      .cls-4, .cls-9 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-2 {
+        stroke: url(#linear-gradient-7);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-9);
+        stroke: url(#linear-gradient-10);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-11);
+        stroke: url(#linear-gradient-12);
+      }
+
+      .cls-11 {
+        opacity: .62;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="13.39" y1="32.54" x2="13.39" y2="7.21" gradientTransform="translate(0 32.27) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10fff1"/>
+      <stop offset=".28" stop-color="#006dff"/>
+      <stop offset=".58" stop-color="#3720ff"/>
+      <stop offset=".78" stop-color="#9d00ff"/>
+      <stop offset="1" stop-color="#ff0097"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="13.42" y1="19.17" x2="13.42" y2="7.5" gradientTransform="translate(0 32.27) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0dfff1"/>
+      <stop offset=".34" stop-color="#0075ff"/>
+      <stop offset=".66" stop-color="#7e16ff"/>
+      <stop offset="1" stop-color="#ff00a8"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="6.61" y1="9.49" x2="6.61" y2="2.09" gradientTransform="translate(0 32.27) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7f22ff"/>
+      <stop offset=".45" stop-color="#df00ff"/>
+      <stop offset="1" stop-color="#ff006e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="20.28" x2="20.28" xlink:href="#linear-gradient-3"/>
+    <linearGradient id="linear-gradient-5" x1="13.39" y1="9.49" x2="13.39" y2="2.09" xlink:href="#linear-gradient-3"/>
+    <linearGradient id="linear-gradient-6" x1="13.39" y1="32.34" x2="13.39" y2="1.96" gradientTransform="translate(0 32.27) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7ffff8"/>
+      <stop offset=".35" stop-color="#1a7dff"/>
+      <stop offset=".7" stop-color="#b421ff"/>
+      <stop offset="1" stop-color="#ff1c91"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-7" x1="13.42" y1="32.55" x2="13.42" y2="1.92" xlink:href="#linear-gradient-6"/>
+    <linearGradient id="linear-gradient-8" x1="6.61" y1="33.24" x2="6.61" y2="1.9" xlink:href="#linear-gradient-6"/>
+    <linearGradient id="linear-gradient-9" x1="20.28" x2="20.28" xlink:href="#linear-gradient-3"/>
+    <linearGradient id="linear-gradient-10" x1="20.28" y1="33.24" x2="20.28" y2="1.9" xlink:href="#linear-gradient-6"/>
+    <linearGradient id="linear-gradient-11" x1="13.39" y1="9.49" x2="13.39" y2="2.09" xlink:href="#linear-gradient-3"/>
+    <linearGradient id="linear-gradient-12" x1="13.39" y1="33.56" x2="13.39" y2="2" xlink:href="#linear-gradient-6"/>
+  </defs>
+  <g class="cls-11">
+    <polygon class="cls-9" points="13.39 .12 26.65 20.39 16.38 24.12 20.3 20.13 13.39 9.29 6.47 20.13 10.4 24.12 .12 20.39 13.39 .12"/>
+    <polygon class="cls-1" points="13.39 13.9 17.29 19.96 13.39 24.66 9.55 19.96 13.39 13.9"/>
+    <polygon class="cls-7" points="2.83 23.29 10.4 27.16 6.64 27.48 2.83 23.29"/>
+    <polygon class="cls-8" points="24.06 23.29 16.49 27.16 20.25 27.48 24.06 23.29"/>
+    <polygon class="cls-10" points="13.39 26.51 10.17 29.98 16.6 29.98 13.39 26.51"/>
+  </g>
+  <g>
+    <polygon class="cls-4" points="13.39 .12 26.65 20.39 16.38 24.12 20.3 20.13 13.39 9.29 6.47 20.13 10.4 24.12 .12 20.39 13.39 .12"/>
+    <polygon class="cls-2" points="13.39 13.9 17.29 19.96 13.39 24.66 9.55 19.96 13.39 13.9"/>
+    <polygon class="cls-3" points="2.83 23.29 10.4 27.16 6.64 27.48 2.83 23.29"/>
+    <polygon class="cls-5" points="24.06 23.29 16.49 27.16 20.25 27.48 24.06 23.29"/>
+    <polygon class="cls-6" points="13.39 26.51 10.17 29.98 16.6 29.98 13.39 26.51"/>
+  </g>
+</svg>
