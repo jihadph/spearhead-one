@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="author" content="Jihad Magalin">
+    <meta name="author" content="Jihad Magalin at jihad@goolins.com">
     <meta name="keywords" content="">
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,6 +24,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital@1&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+HK:wght@300&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Elsie:wght@400;900&family=Homemade+Apple&family=Italiana&family=League+Gothic&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Satisfy&display=swap" rel="stylesheet">
 
     <!-- Default CSS -->
     <link href="/custom/css/bootstrap.min.css" rel="stylesheet">
@@ -44,111 +45,176 @@
     <link rel="stylesheet" href="/custom/css/style.css">
     <link rel="stylesheet" href="/custom/css/quote.css">
     <link rel="stylesheet" href="/custom/css/jm-animation.css">
+    <link rel="stylesheet" href="/custom/css/magalin-general.css">
+    <link rel="stylesheet" href="/custom/css/magalin-font.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <!-- JS -->
     <script src="/custom/js/jQuery-3.6.0.min.js"></script>
     <script src="https://unpkg.com/vue@3"></script>
     <script src="/custom/js/vanilla.js"></script>
 </head>
+
 <body id="home">
 
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-md position-fixed fixed-top top-0 start-50 translate-middle-x mt-3 px-2 py-2 rounded-pill shadow-lg border border-secondary border-opacity-25 navbar-hidden"
+     id="main-navbar-id"
+     style="
+        z-index: 1030;
+        background: rgba(255, 255, 255, 0.30);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        width: calc(100% - 2rem);
+        max-width: 850px;
+     ">
 
+    <div class="container-fluid px-2">
 
-<!-- SECTION 1 -->
-<div class="container-fluid py-5 mb-5">
-    <div class="container text-center">
-        <div class="row align-items-center vh-100">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-2 m-0 ps-2"
+           href="#"
+           aria-label="Spearhead One Home">
 
-            <div class="col-md-8 m-auto" data-aos="zoom-in-up" data-aos-duration="1300">
-                <h2 class="pb-1"><span class="jm-text-blue-violet kv-font-noto fw-bold">Something refreshing is coming soon.</span></h2>
-                <h2 class="fw-light fs-3">
-                    A new live entertainment experience is taking shape in Dubai.
-                </h2>
-            </div>
+            <img src="/custom/img/logo/spearheadone-tab-icon-32X32.svg"
+                 alt=""
+                 width="30"
+                 height="30"
+                 class="d-inline-block">
 
-            <div class="col-md-8 m-auto" data-aos="zoom-in-down" data-aos-duration="1300">
-                <a href="#section_2">
-                    <img src="custom/img/logo/arrow-down.svg" alt="" class="img-fluid white-log" style="max-height: 48px!important;">
-                </a>
-            </div>
+            <img src="/custom/img/logo/SpearheadOne-logo3.svg"
+                 alt="Spearhead One"
+                 height="32"
+                 class="d-inline-block"
+                 style="width: auto;">
+        </a>
 
+        <!-- Mobile Menu Button -->
+        <button class="navbar-toggler border-0 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#dynamicIslandNavbar"
+                aria-controls="dynamicIslandNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse"
+             id="dynamicIslandNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-md-center gap-md-1 mt-3 mt-md-0">
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill"
+                       href="#events">
+                        Events
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill"
+                       href="#tickets">
+                        Tickets
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill"
+                       href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill"
+                       href="#about">
+                        About
+                    </a>
+                </li>
+
+            </ul>
         </div>
+
     </div>
-</div>
+</nav>
 
+<!-- SECTION 01 -- Hero Section Large Screen -->
+<div class="container-fluid d-none d-md-block mb-md-5 jm-bg-black" id="hero-section-large-screen">
+    <div class="container">
+        <div class="row min-vh-100">
 
-<!-- SECTION 2 -->
-<div class="container-fluid py-5 mb-5" id="section_2">
-    <div class="container text-center">
-        <div class="row align-items-center vh-100">
+            <div class="col-12 col-md-6 align-content-center mb-5 mb-md-0">
 
-            <div class="col-md-8 m-auto" data-aos="zoom-in-up" data-aos-duration="1300">
-                <h2 class="pb-1"><span class="jm-text-blue-violet kv-font-noto fw-bold">Get ready.</span></h2>
-                <h2 class="fw-light fs-3">
-                    This February 13, get ready for a special concert event featuring a band from Philippines.
-                </h2>
+                <div class="video-container-vertical m-auto" data-aos="fade-in-slow" data-aos-duration="1300">
+                    <!-- Promotional video -->
+                    <video autoplay muted loop class="">
+                        <source src="/custom/video/sc-showcase-reel.mp4" type="video/mp4">
+                    </video>
+                </div>
+
             </div>
 
-            <div class="col-md-8 m-auto" data-aos="zoom-in-down" data-aos-duration="1300">
-                <a href="#section_3">
-                    <img src="custom/img/logo/arrow-down.svg" alt="" class="img-fluid white-log" style="max-height: 48px!important;">
-                </a>
-            </div>
+            <div class="col-12 col-md-6 align-content-center">
 
-        </div>
-    </div>
-</div>
+                <div class="mb-5" data-aos="zoom-in-up" data-aos-duration="1300">
+                    <div class="display-4 jm-text-blue-violet">
+                        <span class="font-anton-regular">Sponge Cola</span>
+                        <span class="font-homemade-apple-regular display-6">and</span>
+                        <span class="font-pacifico-regular">Karylle</span>
+                    </div>
+                    <span class="font-monospace fs-5 jm-font-white">Stay tuned for event updates, and ticket details.</span>
+                </div>
 
-
-<!-- SECTION 3 -->
-<div class="container-fluid py-5 mb-5" id="section_3">
-    <div class="container text-center">
-        <div class="row align-items-center vh-100">
-
-            <div class="col-md-8 m-auto" data-aos="zoom-in-up" data-aos-duration="1300">
-                <h2 class="pb-1"><span class="jm-text-blue-violet kv-font-noto fw-bold">Tickets.</span></h2>
-                <h2 class="fw-light fs-3">
-                    Stay tuned for event updates, announcements, and ticket details.
-                </h2>
-            </div>
-
-            <div class="col-md-8 m-auto" data-aos="zoom-in-down" data-aos-duration="1300">
-                <a href="#section_4">
-                    <img src="custom/img/logo/arrow-down.svg" alt="" class="img-fluid white-log" style="max-height: 48px!important;">
-                </a>
-            </div>
-
-        </div>
-    </div>
-</div>
-
-
-<!-- SECTION 4 -->
-<div class="container-fluid py-5 mb-5" id="section_4">
-    <div class="container text-center">
-        <div class="row align-items-center vh-100">
-
-            <div class="col-md-8 m-auto" data-aos="zoom-in-up" data-aos-duration="1300">
-
-
-                <div class="">
-                    <a href="#section_4">
-                        <img src="custom/img/logo/spearheadone-tab-icon-32X32.svg" alt="" class="img-fluid white-log" style="max-height: 88px!important;">
+                <div class="text-center" data-aos="zoom-in-down" data-aos-duration="1300">
+                    <a href="#section_2">
+                        <img src="custom/img/logo/arrow-down.svg" alt="" class="img-fluid white-log" style="max-height: 48px!important;">
                     </a>
                 </div>
 
-                <a href="https://www.facebook.com/spearheadone/">
-                    <img src="custom/img/logo/SpearheadOne-logo2.svg" alt="" class="img-fluid white-log" style="max-height: 48px!important;">
-                </a>
-                <div class="py-2"></div>
-                <h2 class="fw-light fs-5">
-                    Follow us on Facebook
-                </h2>
-                <h2 class="fw-light fs-5">
-                    <a class="" style="color:black; text-decoration: none;" href="https://www.facebook.com/spearheadone/">
-                        https://www.facebook.com/spearheadone/
-                    </a>
-                </h2>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- SECTION 01 -- Hero Section Small Screen -->
+<div class="container-fluid mb-5 d-block d-md-none hero-section" id="hero-section-small screen">
+    <div class="row min-vh-100 hero-row">
+
+        <!-- Promotional video -->
+        <video autoplay muted loop class="hero-video" data-aos="fade-in-slow" data-aos-duration="1300">
+            <source src="/custom/video/sc-showcase-reel.mp4" type="video/mp4">
+        </video>
+
+        <!-- Hero content -->
+        <div class="hero-content justify-content-end pb-3">
+            <div class="display-1 mb-3" data-aos="fade-up" data-aos-duration="1300">
+                <div class="font-anton-regular">Sponge Cola</div>
+                <div class="font-homemade-apple-regular display-5">and</div>
+                <div class="font-pacifico-regular">Karylle</div>
+            </div>
+            <span class="font-bodoni-moda fs-6" data-aos="fade-in" data-aos-duration="1300">Stay tuned for event updates, and ticket details.</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- SECTION 02 -->
+<div class="container-fluid mb-5" id="section_2" data-aos="fade-in-slow" data-aos-duration="1300">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-12 col-md-4 m-auto mb-3">
+                <div class="display-6">About</div>
+            </div>
+
+            <div class="col-12 col-md-8 m-auto">
+                <div>Spearhead One was founded to bring the familiar music of our home country to our second home, the UAE.</div>
             </div>
 
         </div>
@@ -156,8 +222,62 @@
 </div>
 
 
+<!-- SECTION 03 -->
+<div class="container-fluid mb-5" data-aos="fade-in-slow" data-aos-duration="1300">
+    <div class="container">
+        <div class="row">
 
-<div class="py-5"></div>
+            <div class="col-12 col-md-4 m-auto mb-3">
+                <div class="display-6">Contact Us</div>
+            </div>
+
+            <div class="col-12 col-md-8 m-auto">
+                <div>We are currently developing our website to offer rich content, an exciting experience, and easy navigation. If you have any suggestions, we would love to hear from you at info@spearheadone.com</div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="container-fluid py-5 border-top">
+    <div class="container">
+        <div class="row align-items-center gy-4">
+
+            <!-- Company Logo and Name -->
+            <div class="col-12 col-md-6 justify-content-center justify-content-md-start">
+                <a href="/" class="d-inline-flex align-items-center text-decoration-none">
+                    <img src="/custom/img/logo/spearheadone-tab-icon-32X32.svg"
+                         alt="Spearhead One Logo"
+                         width="40"
+                         height="40"
+                         class="me-2">
+
+                    <img src="/custom/img/logo/SpearheadOne-logo2.svg"
+                         alt="Spearhead One"
+                         height="36">
+                </a>
+            </div>
+
+            <!-- Social Media Links -->
+            <div class="col-12 col-md-6">
+                <nav class="d-flex justify-content-center justify-content-md-end gap-3"
+                     aria-label="Social media links">
+
+                    <a href="https://www.facebook.com/spearheadone/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="fs-4"
+                       aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                </nav>
+            </div>
+
+        </div>
+    </div>
+</footer>
 
 <!-- SCRIPTS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js" integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK" crossorigin="anonymous"></script>
@@ -166,11 +286,99 @@
 <script src="/custom/js/aos.js"></script>
 <script src="/custom/js/glightbox.min.js"></script>
 <script src="/custom/js/slick.js"></script>
+
 <script>
+    /* Navbar elements */
+    const navbar = document.getElementById("main-navbar-id");
+    const sectionTwo = document.getElementById("hero-section-large-screen");
 
+    /* Check Mobile Device or Small Screen */
+    const mobileQuery = window.matchMedia("(max-width: 767.98px)");
 
+    if (!navbar || !sectionTwo) {
+        console.error("Navbar or target section was not found.");
+    } else {
+        function controlNavbar() {
+            const screenHeight = window.innerHeight;
+            const sectionTwoPosition = sectionTwo.getBoundingClientRect().top;
 
+            console.log("Section position:", sectionTwoPosition);
+
+            /*
+             * Navbar appears after one-third of the section
+             * has moved above the viewport.
+             */
+            const shouldShowNavbar =
+                sectionTwoPosition <= -(screenHeight / 3);
+
+            navbar.classList.toggle(
+                "navbar-visible",
+                shouldShowNavbar
+            );
+
+            navbar.classList.toggle(
+                "navbar-hidden",
+                !shouldShowNavbar
+            );
+        }
+
+        function checkDevice(event) {
+            console.log("Checking device");
+
+            if (event.matches) {
+                /* Mobile: navbar is always visible */
+                navbar.classList.remove(
+                    "rounded-pill",
+                    "navbar-hidden"
+                );
+
+                navbar.classList.add("navbar-visible", "rounded-4");
+
+                /* Disable desktop navbar controls */
+                window.removeEventListener(
+                    "scroll",
+                    controlNavbar
+                );
+
+                window.removeEventListener(
+                    "resize",
+                    controlNavbar
+                );
+
+                console.log("Small screen");
+            } else {
+                /* Desktop */
+                navbar.classList.add("rounded-pill");
+
+                window.addEventListener(
+                    "scroll",
+                    controlNavbar,
+                    { passive: true }
+                );
+
+                window.addEventListener(
+                    "resize",
+                    controlNavbar
+                );
+
+                /* Check immediately */
+                controlNavbar();
+
+                console.log("Big screen");
+            }
+        }
+
+        /* Initial device check */
+        checkDevice(mobileQuery);
+
+        /* Runs only when crossing the 768px breakpoint */
+        mobileQuery.addEventListener(
+            "change",
+            checkDevice
+        );
+    }
 </script>
+
 <script src="/custom/js/common-includes.js"></script>
 </body>
 </html>
