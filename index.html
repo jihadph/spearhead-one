@@ -152,7 +152,7 @@
 
                 <div class="video-container-vertical m-auto" data-aos="fade-in-slow" data-aos-duration="1300">
                     <!-- Promotional video -->
-                    <video autoplay muted loop playsinline webkit-playsinline preload="metadata" class="">
+                    <video autoplay muted loop class="">
                         <source src="/custom/video/sc-showcase-reel.mp4" type="video/mp4">
                     </video>
                 </div>
@@ -187,7 +187,7 @@
     <div class="row min-vh-100 hero-row">
 
         <!-- Promotional video -->
-        <video autoplay muted loop class="hero-video" data-aos="fade-in-slow" data-aos-duration="1300">
+        <video autoplay muted loop playsinline webkit-playsinline preload="metadata" class="hero-video" data-aos="fade-in-slow" data-aos-duration="1300">
             <source src="/custom/video/sc-showcase-reel.mp4" type="video/mp4">
         </video>
 
@@ -377,6 +377,39 @@
             checkDevice
         );
     }
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const video = document.getElementById("showcaseReel");
+
+        // Ensure Safari recognizes the video as muted before playback.
+        video.muted = true;
+        video.defaultMuted = true;
+        video.setAttribute("muted", "");
+        video.setAttribute("playsinline", "");
+
+        function playVideo() {
+            const playPromise = video.play();
+
+            if (playPromise !== undefined) {
+                playPromise.catch(function (error) {
+                    console.warn("Video autoplay was blocked:", error);
+                });
+            }
+        }
+
+        playVideo();
+
+        // Retry when the video becomes ready.
+        video.addEventListener("canplay", playVideo, { once: true });
+
+        // Allows playback after the first user interaction if autoplay is blocked.
+        document.addEventListener("touchstart", playVideo, {
+            once: true,
+            passive: true
+        });
+    });
 </script>
 
 <script src="/custom/js/common-includes.js"></script>
