@@ -1,0 +1,90 @@
+/* Colors */
+/* -------------------------------------------------------------------- */
+.jm-bg-black {
+    background-color: black;
+}
+.jm-bg-white {
+    background-color: white;
+}
+.jm-font-white {
+    color: white;
+}
+
+/* Navbar Section */
+/* -------------------------------------------------------------------- */
+.main-navbar-id {
+    transition: transform 0.35s ease, opacity 0.35s ease;
+}
+.navbar-hidden {
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+}
+.navbar-visible {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Hero Section */
+/* -------------------------------------------------------------------- */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    background-color: #000;
+}
+
+.hero-row {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    filter: brightness(45%); /* slightly dark 65%, recommended 45%, very dark 30%; */
+}
+.hero-content {
+    position: relative;
+    z-index: 200;
+
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+/* video container */
+/* -------------------------------------------------------------------- */
+.video-container-vertical {
+    height: 100vh !important;  /* Scaled down height */
+    aspect-ratio: 9 / 16;
+}
+.video-container-vertical video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* background photos */
+.wallpaper-hero-1 {
+    background-image: url("/custom/img/hero_wallpaper_01.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

@@ -1,0 +1,550 @@
+.font-bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.font-anton-regular {
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.font-pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.font-homemade-apple-regular {
+    font-family: "Homemade Apple", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.font-bodoni-moda {
+    font-family: "Bodoni Moda", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/* ======================================================
+   SPEARHEAD ONE CONCERT TICKET
+====================================================== */
+
+:root {
+    --sho-ticket-primary: #ffcf32;
+    --sho-ticket-primary-dark: #dba800;
+    --sho-ticket-dark: #101010;
+    --sho-ticket-black: #050505;
+    --sho-ticket-light: #ffffff;
+    --sho-ticket-muted: #a6a6a6;
+    --sho-ticket-border: rgba(255, 255, 255, 0.14);
+    --sho-ticket-radius: 28px;
+}
+
+.sho-ticket-section {
+    padding: 60px 20px;
+    background:
+            radial-gradient(
+                    circle at top left,
+                    rgba(255, 207, 50, 0.15),
+                    transparent 35%
+            ),
+            #080808;
+}
+
+.sho-ticket {
+    position: relative;
+    display: grid;
+    grid-template-columns: 300px minmax(420px, 1fr) 230px;
+    width: 100%;
+    max-width: 1120px;
+    min-height: 430px;
+    margin: 0 auto;
+    overflow: hidden;
+    color: var(--sho-ticket-light);
+    background: var(--sho-ticket-dark);
+    border: 1px solid var(--sho-ticket-border);
+    border-radius: var(--sho-ticket-radius);
+    box-shadow:
+            0 30px 80px rgba(0, 0, 0, 0.45),
+            0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ======================================================
+   POSTER AREA
+====================================================== */
+
+.sho-ticket__visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 430px;
+    padding: 28px;
+    overflow: hidden;
+
+    /*
+       Replace this image with your concert poster.
+    */
+    background-image:
+            url("/custom/img/SC+K-WHITE.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.sho-ticket__overlay {
+    position: absolute;
+    inset: 0;
+    background:
+            linear-gradient(
+                    180deg,
+                    rgba(0, 0, 0, 0.18) 0%,
+                    rgba(0, 0, 0, 0.35) 45%,
+                    rgba(0, 0, 0, 0.96) 100%
+            );
+}
+
+.sho-ticket__brand,
+.sho-ticket__headline {
+    position: relative;
+    z-index: 2;
+}
+
+.sho-ticket__logo {
+    width: auto;
+    max-width: 155px;
+    max-height: 45px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.sho-ticket__eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--sho-ticket-primary);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.sho-ticket__headline h2 {
+    margin: 0;
+    font-size: clamp(2.2rem, 4vw, 3.8rem);
+    font-weight: 900;
+    line-height: 0.88;
+    letter-spacing: -0.06em;
+    text-transform: uppercase;
+}
+
+.sho-ticket__headline h2 small {
+    display: block;
+    margin-top: 12px;
+    color: var(--sho-ticket-primary);
+    font-size: 0.38em;
+    line-height: 1;
+    letter-spacing: 0.08em;
+}
+
+.sho-ticket__headline p {
+    margin: 18px 0 0;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* ======================================================
+   MAIN INFORMATION
+====================================================== */
+
+.sho-ticket__information {
+    display: flex;
+    flex-direction: column;
+    padding: 38px;
+    background:
+            linear-gradient(
+                    135deg,
+                    rgba(255, 255, 255, 0.035),
+                    transparent 55%
+            ),
+            var(--sho-ticket-dark);
+}
+
+.sho-ticket__top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 27px;
+    border-bottom: 1px solid var(--sho-ticket-border);
+}
+
+.sho-ticket__top h3 {
+    margin: 6px 0 0;
+    font-size: clamp(1.35rem, 2vw, 1.8rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.sho-ticket__label {
+    display: block;
+    color: var(--sho-ticket-muted);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.sho-ticket__status {
+    flex-shrink: 0;
+    padding: 7px 13px;
+    color: var(--sho-ticket-primary);
+    background: rgba(255, 207, 50, 0.08);
+    border: 1px solid rgba(255, 207, 50, 0.3);
+    border-radius: 100px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.sho-ticket__details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 27px 30px;
+    padding: 28px 0;
+}
+
+.sho-ticket__detail strong {
+    display: block;
+    margin-top: 7px;
+    color: var(--sho-ticket-light);
+    font-size: 0.98rem;
+    font-weight: 750;
+}
+
+.sho-ticket__detail small {
+    display: block;
+    margin-top: 3px;
+    color: var(--sho-ticket-muted);
+    font-size: 0.75rem;
+}
+
+.sho-ticket__pricing {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: auto;
+    padding-top: 22px;
+    border-top: 1px solid var(--sho-ticket-border);
+}
+
+.sho-ticket__price {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 4px;
+    line-height: 1;
+}
+
+.sho-ticket__price small {
+    margin-top: 7px;
+    margin-right: 6px;
+    color: var(--sho-ticket-primary);
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.sho-ticket__price strong {
+    color: var(--sho-ticket-light);
+    font-size: 2.25rem;
+    font-weight: 900;
+    letter-spacing: -0.06em;
+}
+
+.sho-ticket__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 50px;
+    padding: 13px 22px;
+    color: var(--sho-ticket-black);
+    background: var(--sho-ticket-primary);
+    border: 1px solid var(--sho-ticket-primary);
+    border-radius: 100px;
+    font-size: 0.82rem;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition:
+            transform 180ms ease,
+            background-color 180ms ease,
+            box-shadow 180ms ease;
+}
+
+.sho-ticket__button:hover {
+    color: var(--sho-ticket-black);
+    background: #ffdb64;
+    border-color: #ffdb64;
+    box-shadow: 0 12px 30px rgba(255, 207, 50, 0.2);
+    transform: translateY(-2px);
+}
+
+.sho-ticket__button span {
+    font-size: 1.15rem;
+    transition: transform 180ms ease;
+}
+
+.sho-ticket__button:hover span {
+    transform: translateX(3px);
+}
+
+.sho-ticket__notice {
+    margin: 16px 0 0;
+    color: #777777;
+    font-size: 0.68rem;
+    line-height: 1.5;
+}
+
+/* ======================================================
+   TICKET STUB
+====================================================== */
+
+.sho-ticket__stub {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 38px 25px 30px;
+    text-align: center;
+    background:
+            radial-gradient(
+                    circle at center,
+                    rgba(255, 207, 50, 0.08),
+                    transparent 60%
+            ),
+            #0c0c0c;
+    border-left: 2px dashed rgba(255, 255, 255, 0.2);
+}
+
+.sho-ticket__cut-circle {
+    position: absolute;
+    left: -15px;
+    z-index: 3;
+    width: 28px;
+    height: 28px;
+    background: #080808;
+    border-radius: 50%;
+}
+
+.sho-ticket__cut-circle--top {
+    top: -14px;
+}
+
+.sho-ticket__cut-circle--bottom {
+    bottom: -14px;
+}
+
+.sho-ticket__stub-heading strong {
+    display: block;
+    margin-top: 7px;
+    color: var(--sho-ticket-light);
+    font-size: 0.88rem;
+}
+
+.sho-ticket__qr {
+    display: grid;
+    place-items: center;
+    width: 125px;
+    height: 125px;
+    margin: 24px 0;
+    padding: 9px;
+    background: var(--sho-ticket-light);
+    border-radius: 13px;
+}
+
+.sho-ticket__qr img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.sho-ticket__reference strong {
+    display: block;
+    margin-top: 7px;
+    font-size: 0.76rem;
+    letter-spacing: 0.07em;
+}
+
+.sho-ticket__barcode {
+    width: 100%;
+    height: 45px;
+    margin-top: auto;
+    background:
+            repeating-linear-gradient(
+                    90deg,
+                    #ffffff 0,
+                    #ffffff 2px,
+                    transparent 2px,
+                    transparent 5px,
+                    #ffffff 5px,
+                    #ffffff 6px,
+                    transparent 6px,
+                    transparent 9px,
+                    #ffffff 9px,
+                    #ffffff 13px,
+                    transparent 13px,
+                    transparent 16px
+            );
+    opacity: 0.85;
+}
+
+.sho-ticket__scan-text {
+    margin-top: 9px;
+    color: var(--sho-ticket-muted);
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* ======================================================
+   TABLET
+====================================================== */
+
+@media (max-width: 991.98px) {
+    .sho-ticket {
+        grid-template-columns: 250px minmax(350px, 1fr);
+    }
+
+    .sho-ticket__stub {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr 100px 1fr;
+        gap: 25px;
+        min-height: auto;
+        padding: 25px 35px;
+        border-top: 2px dashed rgba(255, 255, 255, 0.2);
+        border-left: 0;
+    }
+
+    .sho-ticket__stub-heading,
+    .sho-ticket__reference {
+        align-self: center;
+    }
+
+    .sho-ticket__qr {
+        width: 95px;
+        height: 95px;
+        margin: 0;
+    }
+
+    .sho-ticket__barcode {
+        grid-column: 1 / -1;
+        height: 35px;
+    }
+
+    .sho-ticket__scan-text {
+        grid-column: 1 / -1;
+        margin-top: -13px;
+    }
+
+    .sho-ticket__cut-circle {
+        top: -15px;
+        width: 28px;
+        height: 28px;
+    }
+
+    .sho-ticket__cut-circle--top {
+        left: -14px;
+    }
+
+    .sho-ticket__cut-circle--bottom {
+        right: -14px;
+        bottom: auto;
+        left: auto;
+    }
+}
+
+/* ======================================================
+   MOBILE
+====================================================== */
+
+@media (max-width: 767.98px) {
+    .sho-ticket-section {
+        padding: 30px 15px;
+    }
+
+    .sho-ticket {
+        display: block;
+        border-radius: 22px;
+    }
+
+    .sho-ticket__visual {
+        min-height: 370px;
+        padding: 24px;
+    }
+
+    .sho-ticket__information {
+        padding: 28px 24px;
+    }
+
+    .sho-ticket__top {
+        display: block;
+    }
+
+    .sho-ticket__status {
+        display: inline-flex;
+        margin-top: 15px;
+    }
+
+    .sho-ticket__details {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 18px;
+    }
+
+    .sho-ticket__pricing {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .sho-ticket__button {
+        width: 100%;
+    }
+
+    .sho-ticket__stub {
+        display: flex;
+        padding: 32px 24px;
+        border-top: 2px dashed rgba(255, 255, 255, 0.2);
+    }
+
+    .sho-ticket__qr {
+        width: 125px;
+        height: 125px;
+        margin: 24px 0;
+    }
+
+    .sho-ticket__barcode {
+        width: 100%;
+        height: 42px;
+        margin-top: 28px;
+    }
+
+    .sho-ticket__scan-text {
+        margin-top: 9px;
+    }
+}
+
+@media (max-width: 420px) {
+    .sho-ticket__details {
+        grid-template-columns: 1fr;
+    }
+
+    .sho-ticket__headline h2 {
+        font-size: 2.6rem;
+    }
+}
