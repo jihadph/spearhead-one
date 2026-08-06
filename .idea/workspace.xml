@@ -3,8 +3,10 @@
   <component name="ChangeListManager">
     <list default="true" id="04733d68-9e1e-4bad-b55d-01a563cd027d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/custom/css/magalin-general.css" beforeDir="false" afterPath="$PROJECT_DIR$/custom/css/magalin-general.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/custom/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/custom/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/custom/img/logo/arrow-down.svg" beforeDir="false" afterPath="$PROJECT_DIR$/custom/img/logo/arrow-down.svg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/reseller.html" beforeDir="false" afterPath="$PROJECT_DIR$/reseller.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,7 +48,8 @@
       <workItem from="1783208432777" duration="719000" />
       <workItem from="1783361320398" duration="8494000" />
       <workItem from="1783396361440" duration="1762000" />
-      <workItem from="1785955211243" duration="1612000" />
+      <workItem from="1785955211243" duration="3412000" />
+      <workItem from="1786046321406" duration="2475000" />
     </task>
     <servers />
   </component>

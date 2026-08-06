@@ -9,6 +9,24 @@
 .jm-font-white {
     color: white;
 }
+.jm-font-darkred {
+    color: darkred;
+}
+.jm-txt-stroke-white {
+    -webkit-text-stroke: 0.01rem white;
+}
+.jm-txt-stroke-vc {
+    -webkit-text-stroke: 0.01rem white;
+}
+.jm-text-blue-violet {
+    color: #545bff;
+}
+.jm-text-hero {
+    color: #000000;
+}
+.jm-text-sponge-cola {
+    color: #f89734;
+}
 
 /* Navbar Section */
 /* -------------------------------------------------------------------- */
@@ -82,9 +100,25 @@
 }
 
 /* background photos */
-.wallpaper-hero-1 {
-    background-image: url("/custom/img/hero_wallpaper_01.jpg");
+.wallpaper-hero-sc-karylle-2027 {
+    background-image: url("/custom/img/landscape-hero-sponge-cola-karylle-2027.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Spotify Music */
+.spotify-player {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: min(350px, calc(100% - 40px));
+    z-index: 9999;
+}
+.spotify-player iframe {
+    display: block;
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
 }
