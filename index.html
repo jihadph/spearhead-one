@@ -60,8 +60,8 @@
 <body id="home">
 
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-md position-fixed fixed-top top-0 start-50 translate-middle-x mt-3 px-2 py-2 rounded-pill shadow-lg border border-secondary border-opacity-25 navbar-hidden"
-     id="main-navbar-id"
+<nav class="navbar navbar-expand-md position-fixed fixed-top top-0 start-50 translate-middle-x mt-3 px-2 py-2 rounded-pill shadow-lg border border-secondary border-opacity-25"
+     id="main-navbar-idx"
      style="
         z-index: 1030;
         background: rgba(255, 255, 255, 0.30);
@@ -75,7 +75,7 @@
 
         <!-- Logo -->
         <a class="navbar-brand d-flex align-items-center gap-2 m-0 ps-2"
-           href="#"
+           href="/index.html"
            aria-label="Spearhead One Home">
 
             <img src="/custom/img/logo/spearheadone-tab-icon-32X32.svg"
@@ -84,7 +84,7 @@
                  height="30"
                  class="d-inline-block">
 
-            <img src="/custom/img/logo/SpearheadOne-logo3.svg"
+            <img src="/custom/img/logo/SpearheadOne-logo2.svg"
                  alt="Spearhead One"
                  height="32"
                  class="d-inline-block"
@@ -111,28 +111,28 @@
 
                 <li class="nav-item">
                     <a class="nav-link px-3 rounded-pill"
-                       href="#events">
+                       href="/events.html">
                         Events
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a class="nav-link px-3 rounded-pill"
-                       href="#tickets">
+                       href="/tickets.html">
                         Tickets
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a class="nav-link px-3 rounded-pill"
-                       href="#contact">
+                       href="/contact.html">
                         Contact
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a class="nav-link px-3 rounded-pill"
-                       href="#about">
+                       href="/about.html">
                         About
                     </a>
                 </li>
@@ -144,38 +144,44 @@
 </nav>
 
 <!-- SECTION 01 -- Hero Section Large Screen -->
-<div class="container-fluid d-none d-md-block mb-md-5 wallpaper-hero-sc-karylle-2027" id="hero-section-large-screen">
-    <div class="container">
-        <div class="row min-vh-100">
+<div class="container-fluid d-none d-md-block wallpaper-hero-sc-karylle-2027" id="hero-section-large-screen">
+    <div class="container min-vh-100 align-content-center">
 
-            <div class="col-12 col-md-6 align-content-center mb-5 mb-md-0">
-
-                <div class="video-container-vertical m-auto" data-aos="fade-in-slow" data-aos-duration="1300">
-                    <!-- Promotional video -->
-                    <video autoplay muted loop class="">
-                        <source src="/custom/video/sc-showcase-reel.mp4" type="video/mp4">
-                    </video>
-                </div>
-
-            </div>
-
-            <div class="col-12 col-md-6 align-content-center">
-
+        <div class="row">
+            <div class="col-12 text-center">
                 <div class="mb-5" data-aos="zoom-in-up" data-aos-duration="1300">
                     <div class="display-4 jm-text-hero">
-                        <span class="font-anton-regular jm-text-sponge-cola">Sponge Cola</span>
-                        <span class="font-homemade-apple-regular display-6">and</span>
-                        <span class="font-pacifico-regular jm-text-blue-violet">Karylle</span>
+                        <img src="/custom/img/sponge-cola/spongecola-logo.png"
+                             alt="Spearhead One"
+                             height="64"
+                             class="d-inline-block"
+                             style="width: auto;">
+                        <div>
+                            <span class="font-homemade-apple-regular fs-5" style="line-height: 12px;">with</span>
+                            <span class="font-pacifico-regular jm-text-blue-violet">Karylle</span>
+                        </div>
                     </div>
                     <span class="font-monospace fs-5">Stay tuned for event updates, and ticket details.</span>
                 </div>
+            </div>
+        </div>
 
-                <div class="text-center" data-aos="zoom-in-down" data-aos-duration="1300">
-                    <a href="#section_2">
-                        <img src="custom/img/logo/arrow-down.svg" alt="" class="img-fluid white-log" style="max-height: 48px!important;">
-                    </a>
+
+        <div class="row">
+
+            <div class="col-12 col-md-6 align-content-center">
+                <div class="video-container-vertical m-auto" data-aos="fade-in-slow" data-aos-duration="1300">
+                    <!-- Promotional video -->
+                    <video autoplay muted loop class="rounded-5">
+                        <source src="/custom/video/sc-showcase-reel.mp4" type="video/mp4">
+                    </video>
                 </div>
+            </div>
 
+            <div class="col-12 col-md-6 align-content-center">
+                <div class=" hero-card bg-img-spotlight-sc-karylle-2027 rounded-5">
+                    &nbsp;
+                </div>
             </div>
 
         </div>
@@ -183,7 +189,7 @@
 </div>
 
 <!-- SECTION 01 -- Hero Section Small Screen -->
-<div class="container-fluid mb-5 d-block d-md-none hero-section" id="hero-section-small screen">
+<div class="container-fluid d-block d-md-none hero-section" id="hero-section-small screen">
     <div class="row min-vh-100 hero-row">
 
         <!-- Promotional video -->
@@ -205,58 +211,30 @@
 </div>
 
 <!-- SECTION 02 -->
-<div class="container-fluid mb-5" id="section_2" data-aos="fade-in-slow" data-aos-duration="1300">
-    <div class="container">
-        <div class="row">
+<div class="container-fluid align-content-center bg-img-abstract-colorful overlay-black-medium vh-100 position-relative d-none">
 
-            <div class="col-12 col-md-4 mb-3">
-                <div class="display-6">About</div>
+        <div class="container position-relative overlay-z-1000">
+            <div class="row">
+
+                <div class="col-12 col-md-6">&nbsp;</div>
+                <div class="col-12 col-md-6 jm-font-white text-center">
+                    <div class="mb-5">
+                        <h1 class="jm-text-blue-violet display-1 font-pacifico-regular mb-5">Sign Up</h1>
+                        <p><input type="text" class="spearhead-email" placeholder="enter your email"></p>
+                    </div>
+                    <div class="fs-5 mb-5 font-monospace">
+                        Be the first to receive exclusive marketing messages, promotions,
+                        and updates on upcoming music and shows from Spearhead One before the news gets out.
+                        Sign up with your email to stay ahead.
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-jm-spearhead rounded-3 font-anton-regular">Sign Up</button>
+                    </div>
+                </div>
+
             </div>
-
-            <div class="col-12 col-md-8">
-                <p>We are dedicated individuals united by a shared passion for music, sports, and live entertainment. With backgrounds spanning diverse industries, we bring a structured, detail-driven approach to creating memorable experiences.</p>
-                <p>Our mission is to connect audiences with world-class talent by curating and delivering exceptional live events. We believe in the power of performance to inspire, energize, and bring people together, whether through music or sport.</p>
-                <p>By combining professional discipline with creative vision, we aim to build platforms where talent can shine and audiences can experience moments of genuine joy. Every event we produce is driven by a commitment to quality, authenticity, and unforgettable experiences.</p>
-            </div>
-
         </div>
-    </div>
-</div>
 
-
-<!-- SECTION 03 -->
-<div class="container-fluid mb-5" data-aos="fade-in-slow" data-aos-duration="1300">
-    <div class="container">
-        <div class="row">
-
-            <div class="col-12 col-md-4 m-auto mb-3">
-                <div class="display-6">Contact Us</div>
-            </div>
-
-            <div class="col-12 col-md-8 m-auto">
-                <div>We are currently developing our website to offer rich content, an exciting experience, and easy navigation. If you have any suggestions, we would love to hear from you at info@spearheadone.com</div>
-            </div>
-
-        </div>
-    </div>
-</div>
-
-<!-- SECTION 4 -->
-<div class="container mb-5">
-    <div class="row">
-        <!-- Floating Spotify Player -->
-        <div class="spotify-player">
-            <iframe
-                    src="https://open.spotify.com/embed/track/0DgmFkzTdM3hpH2WgheJ4b?utm_source=generator"
-                    width="100%"
-                    height="152"
-                    allowfullscreen
-                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                    loading="lazy"
-                    title="Spotify music player">
-            </iframe>
-        </div>
-    </div>
 </div>
 
 <!-- FOOTER -->

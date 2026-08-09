@@ -27,11 +27,85 @@
 .jm-text-sponge-cola {
     color: #f89734;
 }
+.jm-font-pink {
+    color: #E12D98;
+}
+
+/* Dividers */
+/* -------------------------------------------------------------------- */
+.spatial-divider-50 {
+    min-height: 50px;
+}
+.spatial-divider-75 {
+    min-height: 75px;
+}
+.spatial-divider-100 {
+    min-height: 100px;
+}
+
+
+/* Input and Buttons */
+/* -------------------------------------------------------------------- */
+.spearhead-email {
+    width: 100%;
+    padding: 14px 0;
+
+    border: 0;
+    border-bottom: 1px solid rgba(84, 91, 255, 0.8);
+
+    background: transparent;
+    outline: none;
+
+    color: #545bff;
+    font-size: 1.5rem;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.spearhead-email::placeholder {
+    font-size: 1.5rem;
+    color: #545bff;
+    font-weight: 700;
+    opacity: 1;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.btn-jm-spearhead {
+    background-color: #545bff;
+    color: #fff;
+    border: 1px solid #545bff;
+    padding: 0.5rem 3rem;
+    font-weight: 600;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+.btn-jm-spearhead:hover {
+    background-color: #454ce6;
+    border-color: #454ce6;
+    color: #fff;
+}
+
+.btn-jm-spearhead:focus {
+    background-color: #454ce6;
+    border-color: #454ce6;
+    color: #fff;
+}
+
+.btn-jm-spearhead:active {
+    background-color: #393fd1 !important;
+    border-color: #393fd1 !important;
+    color: #fff !important;
+}
 
 /* Navbar Section */
 /* -------------------------------------------------------------------- */
-.main-navbar-id {
-    transition: transform 0.35s ease, opacity 0.35s ease;
+#main-navbar-id {
+    transition:
+            opacity 0.4s ease,
+            transform 0.4s ease,
+            visibility 0s linear 0.4s;
 }
 .navbar-hidden {
     transform: translateY(-120%);
@@ -42,6 +116,25 @@
     transform: translateY(0);
     opacity: 1;
     pointer-events: auto;
+}
+
+#main-navbar-id.navbar-visible {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+    pointer-events: auto;
+
+    transition:
+            opacity 0.4s ease,
+            transform 0.4s ease,
+            visibility 0s;
+}
+
+#main-navbar-id.navbar-hidden {
+    opacity: 0;
+    transform: translateY(-25px);
+    visibility: hidden;
+    pointer-events: none;
 }
 
 /* Hero Section */
@@ -87,16 +180,23 @@
     text-align: center;
 }
 
+.hero-card {
+    height: 50vh !important;  /* Scaled down height */
+    width: 100%;
+    border: 7px solid #545bff;
+}
+
 /* video container */
 /* -------------------------------------------------------------------- */
 .video-container-vertical {
-    height: 100vh !important;  /* Scaled down height */
+    height: 50vh !important;  /* Scaled down height */
     aspect-ratio: 9 / 16;
 }
 .video-container-vertical video {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    border: 7px solid #f89734;
 }
 
 /* background photos */
@@ -106,6 +206,38 @@
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+}
+.bg-img-spotlight-sc-karylle-2027 {
+    background-image: url("/custom/img/spotlight-sponge-cola-karylle-2027.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bg-img-abstract-colorful {
+    background-image: url("/custom/img/abstract_wallpaper_20260807-b.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.bg-img-abstract-glass-violet {
+    background-image: url("/custom/img/abstract-hero-cover-b.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.overlay-black-medium::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 35%);
+    z-index: 0;
+}
+.overlay-z-1000 {
+    z-index: 10000;
 }
 
 /* Spotify Music */
