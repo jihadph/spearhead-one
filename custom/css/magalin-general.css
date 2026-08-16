@@ -272,8 +272,9 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
+    /*background-attachment: fixed;*/
 }
+
 .wallpaper-hero-sc-karylle-2027 {
     background-image: url("/custom/img/landscape-hero-sponge-cola-karylle-2027.webp");
     background-size: cover;
