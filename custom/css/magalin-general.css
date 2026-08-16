@@ -1,10 +1,61 @@
+/* General */
+/* -------------------------------------------------------------------- */
+.jm-min-vh-50 {
+    min-height:50vh!important
+}
+.jm-min-vh-25 {
+    min-height:25vh!important
+}
+
+/* Button */
+/* -------------------------------------------------------------------- */
+.jm-btn-spearhead {
+    position: relative;
+    border: 1px solid transparent;
+    background:
+            linear-gradient(#000000, #000000) padding-box,
+            linear-gradient(to right, #545bff, #E12D98) border-box;
+
+}
+.jm-btn-spearhead-large {
+    position: relative;
+    border: 1px solid transparent;
+    background:
+            linear-gradient(#000000, #000000) padding-box,
+            linear-gradient(to right, #545bff, #E12D98) border-box;
+
+}
+
 /* Colors */
 /* -------------------------------------------------------------------- */
+.jm-bg-spearhead-gradient {
+    background: linear-gradient(
+            135deg,
+            #545bff,
+            #E12D98
+    );
+}
 .jm-bg-black {
     background-color: black;
 }
 .jm-bg-white {
     background-color: white;
+}
+.jm-bg-gradient-darkblue {
+    background: linear-gradient(
+            to bottom,
+            #02031f 0%,
+            #02031f 30%,
+            #000000 100%
+    );
+}
+.jm-border-gradient {
+    position: relative;
+    border: 2px solid transparent;
+
+    background:
+            linear-gradient(#000000, #000000) padding-box,
+            linear-gradient(to right, #545bff, #E12D98) border-box;
 }
 .jm-font-white {
     color: white;
@@ -15,10 +66,16 @@
 .jm-txt-stroke-white {
     -webkit-text-stroke: 0.01rem white;
 }
+.jm-txt-stroke-black {
+    -webkit-text-stroke: 0.01rem black;
+}
 .jm-txt-stroke-vc {
     -webkit-text-stroke: 0.01rem white;
 }
 .jm-text-blue-violet {
+    color: #545bff;
+}
+.jm-text-dark-violet {
     color: #545bff;
 }
 .jm-text-hero {
@@ -30,7 +87,17 @@
 .jm-font-pink {
     color: #E12D98;
 }
-
+.jm-txt-gradient {
+    background: linear-gradient(
+            135deg,
+            #545bff,
+            #E12D98
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
 /* Dividers */
 /* -------------------------------------------------------------------- */
 .spatial-divider-50 {
@@ -200,6 +267,13 @@
 }
 
 /* background photos */
+.bg-img-pexels-a {
+    background-image: url("/custom/img/pexels/pexels-oandremoura-2675648.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
 .wallpaper-hero-sc-karylle-2027 {
     background-image: url("/custom/img/landscape-hero-sponge-cola-karylle-2027.webp");
     background-size: cover;
@@ -229,15 +303,36 @@
     background-repeat: no-repeat;
 }
 
+.bg-img-spearhead-logo-fire {
+    background-image: url("/custom/img/logo/Spearhead-Logo-Fire.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.bg-img-spearhead-logo-fire-dark {
+    background-image: url("/custom/img/logo/Spearhead-Logo-Fire-Dark.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 .overlay-black-medium::before {
     content: "";
     position: absolute;
     inset: 0;
-    background-color: rgba(0, 0, 0, 35%);
+    background-color: rgba(0, 0, 0, 25%);
     z-index: 0;
 }
-.overlay-z-1000 {
-    z-index: 10000;
+.overlay-black-dark::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 50%);
+    z-index: 0;
+}
+.overlay-object {
 }
 
 /* Spotify Music */

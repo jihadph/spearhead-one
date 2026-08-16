@@ -1,3 +1,13 @@
+/* Font Styles  */
+/* -------------------------------------------------------------------- */
+.fnt-hero-1 {
+    font-size: calc(2rem + 2vw);
+    line-height: calc(2rem + 2vw);
+}
+
+
+/* Font Styles  */
+/* -------------------------------------------------------------------- */
 .font-bebas-neue-regular {
     font-family: "Bebas Neue", sans-serif;
     font-weight: 400;
@@ -24,7 +34,23 @@
     font-weight: 400;
     font-style: normal;
 }
+.font-agdasima-regular {
+    font-family: "Agdasima", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
 
+.font-agdasima-bold {
+    font-family: "Agdasima", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.font-vibes {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
 
 /* ======================================================
    SPEARHEAD ONE CONCERT TICKET

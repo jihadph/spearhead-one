@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Jihad Magalin at jihad@goolins.com">
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property='og:image' content="/custom/img/thumbnail.jpg"/>
+    <meta property='og:image:width' content='1200' />
+    <meta property='og:image:height' content='627' />
+
+    <!-- Google Meta -->
+    <!--<meta name="robots" content="noindex">-->
+    <!--<meta name="robots" content="noarchive">-->
+    <!--<meta name="robots" content="max-image-preview:standard">-->
+
+    <title>Spearhead One</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital@1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+HK:wght@300&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agdasima:wght@400;700&family=Anton&family=Bebas+Neue&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Elsie:wght@400;900&family=Homemade+Apple&family=Italiana&family=League+Gothic&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Satisfy&display=swap" rel="stylesheet">
+
+    <!-- Default CSS -->
+    <link href="/custom/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/custom/css/swiper-bundle.min.css" rel="stylesheet">
+    <link href="/custom/css/aos.css" rel="stylesheet">
+    <link href="/custom/css/glightbox.min.css" rel="stylesheet">
+    <link href="/custom/css/slick.css" rel="stylesheet">
+    <link href="/custom/css/slick-theme.css" rel="stylesheet">
+
+    <!-- ICON -->
+    <link rel="icon" href="/custom/img/logo/spearheadone-tab-icon-32X32.svg" />
+    <link rel="apple-touch-icon" href="/custom/img/logo/spearheadone-tab-icon-32X32.png">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/custom/css/jm-common.css">
+    <link rel="stylesheet" href="/custom/css/jm-home.css">
+    <link rel="stylesheet" href="/custom/css/jm-video.css">
+    <link rel="stylesheet" href="/custom/css/style.css">
+    <link rel="stylesheet" href="/custom/css/quote.css">
+    <link rel="stylesheet" href="/custom/css/jm-animation.css">
+    <link rel="stylesheet" href="/custom/css/magalin-general.css">
+    <link rel="stylesheet" href="/custom/css/magalin-font.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- JS -->
+    <script src="/custom/js/jQuery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/vue@3"></script>
+    <script src="/custom/js/vanilla.js"></script>
+</head>
+
+<body id="home">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-md position-fixed fixed-top top-0 start-50 translate-middle-x mt-3 px-2 py-2 rounded-pill shadow-lg border border-secondary border-opacity-25"
+     id="main-navbar-idx"
+     style="
+        z-index: 1030;
+        background: rgba(255, 255, 255, 0.30);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        width: calc(100% - 2rem);
+        max-width: 850px;
+     ">
+
+    <div class="container-fluid px-2">
+
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-2 m-0 ps-2"
+           href="/index.html"
+           aria-label="Spearhead One Home">
+
+            <img src="/custom/img/logo/spearheadone-tab-icon-32X32.svg"
+                 alt=""
+                 width="30"
+                 height="30"
+                 class="d-inline-block">
+
+            <span class="fs-4 font-agdasima-bold jm-text-blue-violet">Spearhead One</span>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button class="navbar-toggler border-0 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#dynamicIslandNavbar"
+                aria-controls="dynamicIslandNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse"
+             id="dynamicIslandNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-md-center gap-md-1 mt-3 mt-md-0">
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill"
+                       href="/events.html">
+                        Events
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill"
+                       href="/tickets.html">
+                        Tickets
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill"
+                       href="/contact.html">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 rounded-pill"
+                       href="/about.html">
+                        About
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<!-- SECTION 01 -- Hero Section Large Screen -->
+<div class="container-fluid d-none d-md-block wallpaper-hero-sc-karylle-2027" id="hero-section-large-screen">
+    <div class="container min-vh-100 align-content-center">
+
+        <div class="row">
+            <div class="col-12 text-center">
+                <div class="mb-5" data-aos="zoom-in-up" data-aos-duration="1300">
+                    <div class="display-4 jm-text-hero">
+                        <img src="/custom/img/sponge-cola/spongecola-logo.png"
+                             alt="Spearhead One"
+                             height="64"
+                             class="d-inline-block"
+                             style="width: auto;">
+                        <div>
+                            <span class="font-homemade-apple-regular fs-5" style="line-height: 12px;">with</span>
+                            <span class="font-pacifico-regular jm-text-blue-violet">Karylle</span>
+                        </div>
+                    </div>
+                    <span class="font-monospace fs-5">Stay tuned for event updates, and ticket details.</span>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row">
+
+            <div class="col-12 col-md-6 align-content-center">
+                <div class="video-container-vertical m-auto" data-aos="fade-in-slow" data-aos-duration="1300">
+                    <!-- Promotional video -->
+                    <video autoplay muted loop class="rounded-5">
+                        <source src="/custom/video/sc-showcase-reel.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 align-content-center">
+                <div class=" hero-card bg-img-spotlight-sc-karylle-2027 rounded-5">
+                    &nbsp;
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- SECTION 01 -- Hero Section Small Screen -->
+<div class="container-fluid d-block d-md-none hero-section" id="hero-section-small screen">
+    <div class="row min-vh-100 hero-row">
+
+        <!-- Promotional video -->
+        <video autoplay muted loop playsinline webkit-playsinline preload="metadata" class="hero-video" data-aos="fade-in-slow" data-aos-duration="1300">
+            <source src="/custom/video/sc-showcase-reel.mp4" type="video/mp4">
+        </video>
+
+        <!-- Hero content -->
+        <div class="hero-content justify-content-end pb-3">
+            <div class="display-1 mb-3" data-aos="fade-up" data-aos-duration="1300">
+                <div class="font-anton-regular">Sponge Cola</div>
+                <div class="font-homemade-apple-regular display-5">and</div>
+                <div class="font-pacifico-regular">Karylle</div>
+            </div>
+            <span class="font-bodoni-moda fs-6" data-aos="fade-in" data-aos-duration="1300">Stay tuned for event updates, and ticket details.</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- SECTION 02 -->
+<div class="container-fluid align-content-center bg-img-abstract-colorful overlay-black-medium vh-100 position-relative d-none">
+
+        <div class="container position-relative overlay-z-1000">
+            <div class="row">
+
+                <div class="col-12 col-md-6">&nbsp;</div>
+                <div class="col-12 col-md-6 jm-font-white text-center">
+                    <div class="mb-5">
+                        <h1 class="jm-text-blue-violet display-1 font-pacifico-regular mb-5">Sign Up</h1>
+                        <p><input type="text" class="spearhead-email" placeholder="enter your email"></p>
+                    </div>
+                    <div class="fs-5 mb-5 font-monospace">
+                        Be the first to receive exclusive marketing messages, promotions,
+                        and updates on upcoming music and shows from Spearhead One before the news gets out.
+                        Sign up with your email to stay ahead.
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-jm-spearhead rounded-3 font-anton-regular">Sign Up</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="container-fluid py-5 border-top">
+    <div class="container">
+        <div class="row align-items-center gy-4">
+
+            <!-- Company Logo and Name -->
+            <div class="col-12 col-md-6 justify-content-center justify-content-md-start">
+                <a href="/" class="d-inline-flex align-items-center text-decoration-none">
+                    <img src="/custom/img/logo/spearheadone-tab-icon-32X32.svg"
+                         alt="Spearhead One Logo"
+                         width="40"
+                         height="40"
+                         class="me-2">
+                    <span class="fs-4 font-agdasima-bold jm-text-blue-violet">Spearhead One</span>
+                </a>
+            </div>
+
+            <!-- Social Media Links -->
+            <div class="col-12 col-md-6">
+                <nav class="d-flex justify-content-center justify-content-md-end gap-3"
+                     aria-label="Social media links">
+
+                    <a href="https://www.facebook.com/spearheadone/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="fs-4"
+                       aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                </nav>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.min.js" integrity="sha384-ODmDIVzN+pFdexxHEHFBQH3/9/vQ9uori45z4JjnFsRydbmQbmL5t1tQ0culUzyK" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
+<script src="/custom/js/swiper-bundle.min.js"></script>
+<script src="/custom/js/aos.js"></script>
+<script src="/custom/js/glightbox.min.js"></script>
+<script src="/custom/js/slick.js"></script>
+
+<script>
+    /* Navbar elements */
+    const navbar = document.getElementById("main-navbar-id");
+    const sectionTwo = document.getElementById("hero-section-large-screen");
+
+    /* Check Mobile Device or Small Screen */
+    const mobileQuery = window.matchMedia("(max-width: 767.98px)");
+
+    if (!navbar || !sectionTwo) {
+        console.error("Navbar or target section was not found.");
+    } else {
+        function controlNavbar() {
+            const screenHeight = window.innerHeight;
+            const sectionTwoPosition = sectionTwo.getBoundingClientRect().top;
+
+            console.log("Section position:", sectionTwoPosition);
+
+            /*
+             * Navbar appears after one-third of the section
+             * has moved above the viewport.
+             */
+            const shouldShowNavbar =
+                sectionTwoPosition <= -(screenHeight / 3);
+
+            navbar.classList.toggle(
+                "navbar-visible",
+                shouldShowNavbar
+            );
+
+            navbar.classList.toggle(
+                "navbar-hidden",
+                !shouldShowNavbar
+            );
+        }
+
+        function checkDevice(event) {
+            console.log("Checking device");
+
+            if (event.matches) {
+                /* Mobile: navbar is always visible */
+                navbar.classList.remove(
+                    "rounded-pill",
+                    "navbar-hidden"
+                );
+
+                navbar.classList.add("navbar-visible", "rounded-4");
+
+                /* Disable desktop navbar controls */
+                window.removeEventListener(
+                    "scroll",
+                    controlNavbar
+                );
+
+                window.removeEventListener(
+                    "resize",
+                    controlNavbar
+                );
+
+                console.log("Small screen");
+            } else {
+                /* Desktop */
+                navbar.classList.add("rounded-pill");
+
+                window.addEventListener(
+                    "scroll",
+                    controlNavbar,
+                    { passive: true }
+                );
+
+                window.addEventListener(
+                    "resize",
+                    controlNavbar
+                );
+
+                /* Check immediately */
+                controlNavbar();
+
+                console.log("Big screen");
+            }
+        }
+
+        /* Initial device check */
+        checkDevice(mobileQuery);
+
+        /* Runs only when crossing the 768px breakpoint */
+        mobileQuery.addEventListener(
+            "change",
+            checkDevice
+        );
+    }
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const video = document.getElementById("showcaseReel");
+
+        // Ensure Safari recognizes the video as muted before playback.
+        video.muted = true;
+        video.defaultMuted = true;
+        video.setAttribute("muted", "");
+        video.setAttribute("playsinline", "");
+
+        function playVideo() {
+            const playPromise = video.play();
+
+            if (playPromise !== undefined) {
+                playPromise.catch(function (error) {
+                    console.warn("Video autoplay was blocked:", error);
+                });
+            }
+        }
+
+        playVideo();
+
+        // Retry when the video becomes ready.
+        video.addEventListener("canplay", playVideo, { once: true });
+
+        // Allows playback after the first user interaction if autoplay is blocked.
+        document.addEventListener("touchstart", playVideo, {
+            once: true,
+            passive: true
+        });
+    });
+</script>
+
+<script src="/custom/js/common-includes.js"></script>
+</body>
+</html>
