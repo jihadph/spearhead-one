@@ -41,6 +41,9 @@
 .jm-bg-white {
     background-color: white;
 }
+.jm-bg-offwhite {
+    background-color: #cccccc;
+}
 .jm-bg-gradient-darkblue {
     background: linear-gradient(
             to bottom,

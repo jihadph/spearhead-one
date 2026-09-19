@@ -4,6 +4,7 @@
     <list default="true" id="04733d68-9e1e-4bad-b55d-01a563cd027d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/custom/css/magalin-general.css" beforeDir="false" afterPath="$PROJECT_DIR$/custom/css/magalin-general.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,7 +57,15 @@
       <workItem from="1786046321406" duration="2733000" />
       <workItem from="1786123009314" duration="21989000" />
       <workItem from="1786559595840" duration="7873000" />
-      <workItem from="1786886018331" duration="15790000" />
+      <workItem from="1786886018331" duration="19697000" />
+      <workItem from="1787234918193" duration="7496000" />
+      <workItem from="1787351772072" duration="701000" />
+      <workItem from="1787413061269" duration="595000" />
+      <workItem from="1787442989183" duration="662000" />
+      <workItem from="1787658580109" duration="870000" />
+      <workItem from="1788063375417" duration="4465000" />
+      <workItem from="1789353192887" duration="1204000" />
+      <workItem from="1789803935373" duration="2945000" />
     </task>
     <servers />
   </component>
